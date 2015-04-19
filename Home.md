@@ -16,42 +16,6 @@ image4.src="Images/Rome.png"
 
 //-->
 </script>
-
-<!--Date and Time Scripts-->
-<script type="text/javascript">
-
-//adds zeros to the front of numbers <10 in time
-function checkTime(i){
-    if (i<10) {
-        i="0" + i;
-    }
-    return i;
-}
-
-var weekday=new Array(7);
-weekday[0]="Sunday";
-weekday[1]="Monday";
-weekday[2]="Tuesday";
-weekday[3]="Wednesday";
-weekday[4]="Thursday";
-weekday[5]="Friday";
-weekday[6]="Saturday";
-
-var monthnames=new Array(12);
-monthnames[0]="January";
-monthnames[1]="February";
-monthnames[2]="March";
-monthnames[3]="April";
-monthnames[4]="May";
-monthnames[5]="June";
-monthnames[6]="July";
-monthnames[7]="August";
-monthnames[8]="September";
-monthnames[9]="October";
-monthnames[10]="November";
-monthnames[11]="December";
-
-</script>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <title>Jasmine Spec Runner v2.0.2</title>
 
