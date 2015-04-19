@@ -40,7 +40,7 @@ image4.src="Images/Rome.png"
 </head>
 
 <body>
-<img src="Images/logo.png" height="100" width="200"/>
+![](Images/logo.png)
 <img class="img" src="Images/logo.png" height="100" width="200"/>
 <div id="header">
  <h1> Welcome to Luxury Hotels</h1>
